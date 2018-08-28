@@ -1,0 +1,32 @@
+# HEVx Design and Roadmap
+
+## Terminology
+- IRISgl - Current version of IRIS based on OpenSceneGraph and OpenGL
+- IRISvk - Proposed new version of IRIS based on Vulkan
+
+## Key Functionality in IRISgl
+- iris::SceneGraph - the main renderer, uses osg::Viewer, manages scenegraph
+- iris::Window - manages an actual window and graphics context
+- iris::Pane - manages a camera and is attached to an iris::Window
+- iris::Nav - manages the Nav scenegraph node
+- DSO/setHeadWandMatrix - reads the tracking data and updates the scenegraph
+- DSO/desktopWindow - manages the desktop and console 3D windows
+- DSO/immersiveWindow - manages a CAVE window
+- DSO/wandJoystickNav - updates the Nav scenegraph node based on user input
+
+## Roadmap for IRISvk
+1. Instrument IRISgl to record all control commands to a file. This file can
+   then be consulted after running through all of the demos to see which
+   control commands are being actively used.
+2. Implement Stage-1 IRISvk:
+   - 3D Windows (both desktop and immersive)
+   - Head Tracking
+   - Limited set of control commands
+   - Able to render basic scenes (i.e. likely no real scenegraph)
+   - JSON for configuration (goal being to elimate any hard-coded values)
+   - Functionality tests
+3. Implement Stage-2 IRISvk:
+   - All functionality necessary for the concrete SRM demo to run
+   - Rendering tests
+4. Implement Stage-3 IRISvk:
+   - Fully functional for all currently active demos.
