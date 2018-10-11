@@ -3,6 +3,11 @@
 ## Terminology
 - IRISgl - Current version of IRIS based on OpenSceneGraph and OpenGL
 - IRISvk - Proposed new version of IRIS based on Vulkan
+- IRIS - API-agnostic version of IRIS
+- IDEA - IRIS Development Environment for Applications
+
+## High-Level Architecture Diagram
+![Basic System Architecture](https://github.com/usnistgov/hevx/blob/master/docs/basic_system_architecture.pdf)
 
 ## Key Functionality in IRISgl
 - iris::SceneGraph - the main renderer, uses osg::Viewer, manages scenegraph
