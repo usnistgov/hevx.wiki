@@ -8,6 +8,7 @@
 
 ## High-Level Architecture Diagram
 ![Basic System Architecture](https://github.com/usnistgov/hevx/blob/master/docs/basic_system_architecture.png)
+The current HEV system is in blue, the new HEVx system is in red.
 
 ## Key Functionality in IRISgl
 - iris::SceneGraph - the main renderer, uses osg::Viewer, manages scenegraph
