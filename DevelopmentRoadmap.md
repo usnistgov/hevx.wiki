@@ -7,7 +7,7 @@
 - IDEA - IRIS Development Environment for Applications
 
 ## High-Level Architecture Diagram
-![Basic System Architecture](https://github.com/usnistgov/hevx/blob/master/docs/basic_system_architecture.pdf)
+![Basic System Architecture](https://github.com/usnistgov/hevx/blob/master/docs/basic_system_architecture.png)
 
 ## Key Functionality in IRISgl
 - iris::SceneGraph - the main renderer, uses osg::Viewer, manages scenegraph
