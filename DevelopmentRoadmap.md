@@ -24,16 +24,20 @@ In the diagram below, the current HEV system is in blue, the new HEVx system is 
 1. Instrument IRISgl to record all control commands to a file. This file can
    then be consulted after running through all of the demos to see which
    control commands are being actively used.
+   - Timeline: 1 month
 2. Implement Stage-1 IRISvk:
    - 3D Windows (both desktop and immersive)
    - Head Tracking
    - Limited set of control commands
    - Able to render basic scenes (i.e. likely no real scenegraph)
-   - JSON for configuration (goal being to elimate any hard-coded values)
+   - JSON for configuration (goal being to eliminate any hard-coded values)
    - Functionality tests
+   - Timeline: 5 months
 3. Implement Stage-2 IRISvk:
    - All functionality necessary for the concrete SRM demo to run
    - Rendering tests
+   - Timeline: 9 months
 4. Implement Stage-3 IRISvk:
    - Fully functional for all currently active demos.
    - All IDEA ants working.
+   - Timeline: 12 months
