@@ -25,12 +25,15 @@ In the diagram below, the current HEV system is in blue, the new HEVx system is 
    then be consulted after running through all of the demos to see which
    control commands are being actively used.
    - Timeline: 1 month
+   - Completed 2018-11-15
 2. Implement Stage-1 IRISvk:
    - 3D Windows (both desktop and immersive)
+     - 2018-12-06: 40% complete
    - Head Tracking
    - Limited set of control commands
    - Able to render basic scenes (i.e. likely no real scenegraph)
    - JSON for configuration (goal being to eliminate any hard-coded values)
+     - 2018-12-06: 80% complete
    - Functionality tests
    - Timeline: 5 months
 3. Implement Stage-2 IRISvk:
