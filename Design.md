@@ -1,4 +1,4 @@
-# HEVx Design and Roadmap
+# HEVx Design
 
 ## Terminology
 - IRISgl - Current version of IRIS based on OpenSceneGraph and OpenGL
