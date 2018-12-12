@@ -20,5 +20,3 @@ In the diagram below, the current HEV system is in blue, the new HEVx system is 
 - DSO/immersiveWindow - manages a CAVE window
 - DSO/wandJoystickNav - updates the Nav scenegraph node based on user input
 
-## Roadmap for IRISvk
-[This is being tracked via projects](https://github.com/usnistgov/hevx/projects)
