@@ -8,7 +8,7 @@
 
 ## High-Level Architecture Diagram
 In the diagram below, the current HEV system is in blue, the new HEVx system is in red. Importantly, our ants are all built on top of IRIS using control commands and thus switching from IRISgl to IRISvk should be straightforward.
-![Basic System Architecture](https://github.com/usnistgov/hevx/blob/master/docs/basic_system_architecture.png)
+![Basic System Architecture](https://github.com/usnistgov/hevx/blob/master/docs/figures/high_level_architecture.svg)
 
 ## Key Functionality in IRISgl
 - iris::SceneGraph - the main renderer, uses osg::Viewer, manages scenegraph
