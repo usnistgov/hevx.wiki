@@ -16,13 +16,15 @@ HEVx VRPN Architecture
 ```
 +-----+              +----------------------+                +-------------------------+
 | ART |---Ethernet-->| VRPN server (laptop) |---Ethernet--+->| VRPN client (cave host) |
-+-----+              +----------+-----------+             |  +-------------------------+
-                                |                         |  
++-----+              +----------------------+             |  +-------------------------+
+                                |                         |
+                                |                         |  +-------------------------+
+                                |                         +->| VRPN client (cave host) |
                                 V                         |  +-------------------------+
-                     +---------------------+              +->| VRPN client (cave host) |
-                     | dtk server (laptop) |              |  +-------------------------+
-                     | legacy applications |
                      +---------------------+
+                     | dtk server (laptop) |                +------------------------+
+                     | legacy applications |---Ethernet--+->| dtk-client (cave host) |
+                     +---------------------+             |  +------------------------+
 ```
 - The main "server" will be the VRPN server running on the tracker laptop.
 - VRPN clients (iris-viewer, Paraview) will communicate with the main server.
