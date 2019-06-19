@@ -15,5 +15,7 @@
 * Get Paraview working on the development CAVE host.
   - This will likely require VRPN to be configured and running.
 
+* Implement a Mandelbrot/Julia set visualization using Mesh Shaders
+
 ## Needs more thinking about:
 * Convert existing HEV GPU Spheres into RTX / Mesh Shaders
